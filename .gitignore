@@ -88,3 +88,5 @@ temp/
 *.tmp
 key.json
 key.json.b64
+
+.env.cloud
